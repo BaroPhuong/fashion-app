@@ -1,0 +1,46 @@
+# Flutter & Dart
+.dart_tool/
+.pub-cache/
+pubspec.lock
+*.dart_tool/
+*.pubspec.lock
+
+# Build & Generated files
+build/
+**/build/
+android/app/build/
+ios/Flutter/App.framework/
+ios/Flutter/Flutter.framework/
+ios/Pods/
+ios/.symlinks/
+ios/Runner.xcworkspace/
+
+# IDE & Editor
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment & Secrets
+.env
+*.env
+key.properties
+android/key.properties
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+
+# Logs & Coverage
+*.log
+coverage/
+doc/api/
+
+# Miscellaneous
+.flutter-plugins
+.flutter-plugins-dependencies
